@@ -33,7 +33,13 @@ const candidates: { text: string; note: string }[] = [
   },
 ];
 
-const chosen = candidates[0].text;
+// Pass 2, after re-reading the brief: criterion 1 needs the drop to be explicit,
+// so the line now opens by owning it ("Yes, I dropped your video interview"),
+// which also removes the setup a reader had to infer (criterion 5).
+const revised =
+  "Yes, I dropped your video interview, but if you got that job you'd move out, and I'm just not ready to be someone else's router.";
+
+const chosen = revised;
 
 function checkEntry(text: string): void {
   const len = [...text].length;
